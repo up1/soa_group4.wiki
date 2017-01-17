@@ -2,5 +2,5 @@
 
 #### Workshop 17/1/2017
 * [Set Java Path](https://github.com/up1/soa_group4/wiki/.set-javac-path)
-* [How to install MAVEN](https://github.com/up1/soa_group4/wiki/.Apache-Maven-install)
+* [Setup + Configuration MAVEN](https://github.com/up1/soa_group4/wiki/.Setup---config.-Maven)
 * [Build & Run demo service](https://github.com/up1/soa_group4/wiki/.Run-demo-service)
