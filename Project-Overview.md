@@ -12,6 +12,7 @@
 * แก้ไขโปรไฟล์
 * แชท
 
+
 **Service**:
 * Chat 			//พูดคุยกับคนที่ปัดขวาเหมือนกัน เก็บข้อมูลการแชท
 * Autentication	        //การยืนยันตัวตน เข้าสู่ระบบ
@@ -21,9 +22,11 @@
 * Notification		// แจ้งเตือนเมื่อปัดตรงกัน/ แชทเด้ง
 * Matching		// จับคู่ให้ผู้ใช้
 
+
 **Diagram**:
 
-**UI**([Tinder](https://play.google.com/store/apps/details?id=com.tinder&hl=th)):  
+
+**UI** ([Tinder](https://play.google.com/store/apps/details?id=com.tinder&hl=th)):  
 
 ![](https://lh3.googleusercontent.com/-YPqeO3QJ9lh_IMMULfoMKGS9GWAP9YieeZKZcWIj75eNstru7t12x5iF5vzozysnbZQ=h300-rw)
 ![](https://lh3.googleusercontent.com/RvNiaOYNSsnpBCdkeYqgcuv5VX3iLavQ_wimW9Q7xQwkPVbgn2IxzlkiykjntBcmCp8=h300-rw)
