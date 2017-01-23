@@ -4,3 +4,6 @@
 * [Set Java Path](https://github.com/up1/soa_group4/wiki/.set-javac-path)
 * [Setup + Configuration MAVEN](https://github.com/up1/soa_group4/wiki/.Setup---config.-Maven)
 * [Build & Run demo service](https://github.com/up1/soa_group4/wiki/.Run-demo-service)
+
+### Assignment 17/1/2017
+* [Project Page](Project Overview)
