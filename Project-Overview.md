@@ -21,9 +21,8 @@
 * Matching		// จับคู่ให้ผู้ใช้  
 
 **Diagram**:  
-https://drive.google.com/a/kmitl.ac.th/file/d/0BzBMNFV-GshxWUhYTzc5QmFkbTA/view?usp=sharing
+* [Diagram](https://drive.google.com/a/kmitl.ac.th/file/d/0BzBMNFV-GshxWUhYTzc5QmFkbTA/view?usp=sharing)
 ![](https://github.com/up1/soa_group4/blob/master/Upload%20picture/Assignment%20SOA%20(2).png?raw=true)
-
 **UI** ([Tinder](https://play.google.com/store/apps/details?id=com.tinder&hl=th)):  
 
 ![](https://lh3.googleusercontent.com/-YPqeO3QJ9lh_IMMULfoMKGS9GWAP9YieeZKZcWIj75eNstru7t12x5iF5vzozysnbZQ=h300-rw)
