@@ -25,6 +25,10 @@ Diagram:
 
 UI(Tinder app):  
 ![](https://lh3.googleusercontent.com/-YPqeO3QJ9lh_IMMULfoMKGS9GWAP9YieeZKZcWIj75eNstru7t12x5iF5vzozysnbZQ=h400-rw)
+![](https://lh3.googleusercontent.com/RvNiaOYNSsnpBCdkeYqgcuv5VX3iLavQ_wimW9Q7xQwkPVbgn2IxzlkiykjntBcmCp8=h400-rw)
+![](https://lh3.googleusercontent.com/n_TlupYnOnLRA8JgZ2HXIoFPlEN2t4xAbl82v71n1ikZKcTaQjEBr6pYOjZtDky7zw=h400-rw)
+![](https://lh3.googleusercontent.com/hOaLVDEzKSvUVcfbx0qaYY1PeEucoBBTp3YJ7f2GtvSDiL0KnA-6OGLBA0u6DslC8hY=h400-rw)
+
 
 
 
