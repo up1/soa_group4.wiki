@@ -1,3 +1,4 @@
+* [Home](Home)
 * Project
    * [Project Overview](Project Overview)
 * Java
