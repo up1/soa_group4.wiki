@@ -27,7 +27,7 @@
   
     ![](https://www.img.in.th/images/fa226d6fafd0032577e357e414c5006f.png)  
   
-    * ไปที่ [http://localhost:9001/users](http://localhost:9001/users) จะแสดงข้อมูล page แรกที่มีข้อมูลทั้งหมด 10 user  
+  * ไปที่ [http://localhost:9001/users](http://localhost:9001/users) จะแสดงข้อมูล page แรกที่มีข้อมูลทั้งหมด 10 user  
   
     ![](https://www.img.in.th/images/822efcbf33260c62f1db9ecfa051d3f2.png)  
   
