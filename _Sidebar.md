@@ -1,6 +1,7 @@
 * [Home](Home)
 * Project
    * [Project Overview](Project Overview)
+* [Subject summary](Subject summary)
 * Java
    * [Setup Java](set javac path)
 * Maven
