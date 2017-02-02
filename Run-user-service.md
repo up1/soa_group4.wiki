@@ -20,10 +20,10 @@
 6. เปิด Browser  
   * ไปที่ [http://localhost:9001/user](http://localhost:9001/user) จะแสดงข้อมูลของ user id1  
   
-  ![](https://www.img.in.th/images/4a7416a85d0c55808834400cc3b60f22.png)  
+    ![](https://www.img.in.th/images/4a7416a85d0c55808834400cc3b60f22.png)  
   
-  สามารถเลือกแสดงข้อมูลได้โดยใส่ parameter เป็น id เช่น [http://localhost:9001/user?id=5](http://localhost:9001/user?id=5)  
-  จะแสดงข้อมูลของ user id 5  
+    สามารถเลือกแสดงข้อมูลได้โดยใส่ parameter เป็น id เช่น [http://localhost:9001/user?id=5](http://localhost:9001/user?id=5)  
+    จะแสดงข้อมูลของ user id 5  
   
   ![](https://www.img.in.th/images/fa226d6fafd0032577e357e414c5006f.png)  
   
