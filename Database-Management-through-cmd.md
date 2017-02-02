@@ -3,72 +3,72 @@
 
 `mysql -uroot -proot --port 3077`
 
-![](https://github.com/up1/soa_group4/blob/master/Upload%20picture/01%20For%20Check%20if%20Database%20is%20ready.png)
+![](https://www.img.in.th/images/bb6340bbf78d4829490bad78bbaeb758.png)
 
 
 2.) หากไม่เกิดปัญหาใดๆ ก็จะได้ตามรูป แสดงว่าฐานข้อมูลพร้อมใช้งานแล้ว
 
-![](https://github.com/up1/soa_group4/blob/master/Upload%20picture/02%20Database%20ready.png)
+![](https://www.img.in.th/images/edaee230334cabcf0967f769895e0af2.png)
 
 
 3.) ตรวจสอบฐานข้อมูลทั้งหมดโดยการใส่
 
 `show databases;`
 
-![](https://github.com/up1/soa_group4/blob/master/Upload%20picture/03%20showDB.png)
+![](https://www.img.in.th/images/b78988ec37e52274b58d4ec347c2406e.png)
 
 4.) cmd จะแสดงรายชื่อฐานข้อมูลทั้งหมด
 
-![](https://github.com/up1/soa_group4/blob/master/Upload%20picture/04%20showDB%20result.png)
+![](https://www.img.in.th/images/f872e8eaf8fd2908987a98ad6f3b5721.png)
 
 5.) หากต้องการสร้างฐานข้อมูลขึ้นมาใหม่ โดยใช้ชื่อว่า "bubu" พิมพ์
 
 `create database bubu;`
 
-![](https://github.com/up1/soa_group4/blob/master/Upload%20picture/05%20createDB.png)
+![](https://www.img.in.th/images/72b491b8b326b6d9162f80b2ef56b6df.png)
 
 6.) หากการสร้างสำเร็จจะได้ดังภาพ
 
-![](https://github.com/up1/soa_group4/blob/master/Upload%20picture/06%20createDBok.png)
+![](https://www.img.in.th/images/d48bf2dc79c74782754709e9daeb4fff.png)
 
 7.) ตรวจสอบฐานข้อมูลที่เพิ่งสร้าง โดยการใส่
 
 `show databases;`
 
-![](https://github.com/up1/soa_group4/blob/master/Upload%20picture/07%20showcreateDB.png)
+![](https://www.img.in.th/images/ba92acf0c056bee8918212053ba40896.png)
 
 8.) ทำการเปลี่ยนเรียกใช้งานฐานข้อมูล "bubu" ป้อนคำสั่ง
 
 `use bubu;`
 
-![](https://github.com/up1/soa_group4/blob/master/Upload%20picture/08%20useDB.png)
+![](https://www.img.in.th/images/e6ccd2c7d542468a87bc746a99d49beb.png)
 
 9.) หากเปลี่ยนฐานข้อมูลเรียบร้อย cmd จะขึ้นว่า
 
-![](https://github.com/up1/soa_group4/blob/master/Upload%20picture/09%20useDBok.png)
+![](https://www.img.in.th/images/06bf2207fc5f16ec7672edf137e74122.png)
 
 10.) จากนั้นให้ฐานข้อมูลแสดงข้อมูลตารางทั้งหมด ป้อนคำสั่ง
 
 `show tables;`
 
-![](https://github.com/up1/soa_group4/blob/master/Upload%20picture/10%20showTable.png)
+![](https://www.img.in.th/images/07708625e56c32e4dbb50897adc4ffaf.png)
 
 11.) เนื่องจากไม่ได้มีการสร้างตารางใดๆในฐานข้อมูล cmd จึงแจ้งว่า
 
-![](https://github.com/up1/soa_group4/blob/master/Upload%20picture/11%20showTableEmpty.png)
+![](https://www.img.in.th/images/a79dea4f982f0ba1906bbc291e897ecf.png)
 
 12.) การสร้างตาราง สมมติให้ชื่อว่า table1 ลงในฐานข้อมูล โดยป้อนคำสั่ง
 
 `create table table1;`
 
-![](https://github.com/up1/soa_group4/blob/master/Upload%20picture/12%20createTable.png)
+![](https://www.img.in.th/images/c7b20914b22d5eab3f46d3ff7b213b0c.png)
 
 13.) เมื่อคำสั่งผ่าน จะได้ดังภาพ
 
-![](https://github.com/up1/soa_group4/blob/master/Upload%20picture/13createTableok.png)
+![](https://www.img.in.th/images/efc8649a75b0fa47f8b02557c2b5c2c7.png)
 
 14.) แสดงข้อมูลตารางอีกครั้งเพื่อตรวจสอบตารางที่เพิ่งสร้าง โดยป้อนคำสั่ง
 
 `show tables;`
 
-![](https://github.com/up1/soa_group4/blob/master/Upload%20picture/14%20showTableok.png)
+![](https://www.img.in.th/images/ddbd2dc9c936e84744b82825ac76e1af.png)
