@@ -19,13 +19,20 @@
   
 6. เปิด Browser  
   * ไปที่ [http://localhost:9001/user](http://localhost:9001/user) จะแสดงข้อมูลของ user id1  
+  
   ![](https://www.img.in.th/images/4a7416a85d0c55808834400cc3b60f22.png)  
+  
   สามารถเลือกแสดงข้อมูลได้โดยใส่ parameter เป็น id เช่น [http://localhost:9001/user?id=5](http://localhost:9001/user?id=5)  
   จะแสดงข้อมูลของ user id 5  
+  
   ![](https://www.img.in.th/images/fa226d6fafd0032577e357e414c5006f.png)  
-  * ไปที่ [http://localhost:9001/users](http://localhost:9001/users) จะแสดงข้อมูล page แรกที่มีข้อมูลทั้งหมด 10 user
+  
+  * ไปที่ [http://localhost:9001/users](http://localhost:9001/users) จะแสดงข้อมูล page แรกที่มีข้อมูลทั้งหมด 10 user  
+  
   ![](https://www.img.in.th/images/822efcbf33260c62f1db9ecfa051d3f2.png)  
+  
   สามารถเลือกได้ว่าจะให้แสดง page ที่เท่าไหร่ และจำนวน item ต่อ page เท่าไหร่ โดยใส่ parameter page และ items  
-  เช่น [http://localhost:9001/users?page=3&items=4](http://localhost:9001/users?page=3&items=4)  
+  เช่น [http://localhost:9001/users?page=3&items=4](http://localhost:9001/users?page=3&items=4) 
+   
   ![](https://www.img.in.th/images/16b52c553e6db362c1d2c908bf201ec3.png)  
   
