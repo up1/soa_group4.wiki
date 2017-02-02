@@ -2,9 +2,9 @@
 * Project
    * [Project Overview](Project Overview)
 * Java
-   * [Setup Java](.set javac path)
+   * [Setup Java](set javac path)
 * Maven
-   * [Setup Maven](.Setup---config.-Maven)
-   * [Build & Run Demo Service](.Run demo service)
+   * [Setup Maven](Setup---config.-Maven)
+   * [Build & Run Demo Service](Run demo service with Spring boot)
 * MySQL
    * [Database Management](Database Management through cmd)
