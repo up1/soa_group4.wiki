@@ -33,3 +33,5 @@ Screen short by _Patopatohoho_
 8. จัดการติดตั้ง //next next next...
   
   ![](https://www.img.in.th/images/1b3f6fc822a90a79ef2c8a6ad98942f3.jpg)
+
+[<<<Back](https://github.com/up1/soa_group4/wiki)
