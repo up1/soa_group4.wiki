@@ -22,7 +22,7 @@ _ต้องการ Go Lang และ Git ในการใช้งาน �
 
   ![](https://www.img.in.th/images/699f9df6dc44d8e0449cc5258564a8af.png)
 
-* ถ้ารันแล้ว เทสเคสถูกหมดจะขึ้น PASS แต่ถ้าไม่ผ่านอย่างนอก 1 เคส จะขึ้นว่า NOT PASS
+* ถ้ารันแล้ว เทสเคสถูกหมดจะขึ้น PASS แต่ถ้าไม่ผ่านอย่างน้อย 1 เคส จะขึ้นว่า NOT PASS
 
   ![](https://www.img.in.th/images/e7c26a7bb88ae0ebed24b5458bfe3217.png)
 
