@@ -72,3 +72,5 @@
 `show tables;`
 
 ![](https://www.img.in.th/images/ddbd2dc9c936e84744b82825ac76e1af.png)
+
+[<<<Back](https://github.com/up1/soa_group4/wiki)
