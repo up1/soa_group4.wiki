@@ -12,4 +12,5 @@
 * [Database Management through cmd](https://github.com/up1/soa_group4/wiki/Database-Management-through-cmd)
 
 #### Assignment 31/1/2017
-* [Database Management through cmd](#)
+* [How to install Go](#)
+* [How to install Silk](#)
