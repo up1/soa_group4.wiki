@@ -11,3 +11,4 @@
    * [Database Management](Database Management through cmd)
 * User-service
    * [Run user-service](Run user service)
+* [Install Go](Install Go)
