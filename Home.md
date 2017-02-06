@@ -13,4 +13,4 @@
 
 #### Assignment 31/1/2017
 * [How to install Go](https://github.com/up1/soa_group4/wiki/Install%20Go)
-* [How to install & run Silk](#)
+* [How to install & run Silk](https://github.com/up1/soa_group4/wiki/Silk---Install-And-Run)
