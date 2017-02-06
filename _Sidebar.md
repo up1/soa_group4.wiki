@@ -11,7 +11,6 @@
    * [Database Management](Database Management through cmd)
 * User-service
    * [Run user-service](Run user service)
-* Go
+* API testing with Silk
    * [Install Go](Install Go)
-* Silk
    * [Install and Run](Silk---Install-And-Run)
