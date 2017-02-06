@@ -2,7 +2,7 @@
 
 #### Workshop 17/1/2017
 * [Set Java Path](https://github.com/up1/soa_group4/wiki/set%20javac%20path)
-* [Setup + Configuration MAVEN](https://github.com/up1/soa_group4/wiki/.Setup---config.-Maven)
+* [Setup + Configuration MAVEN](https://github.com/up1/soa_group4/wiki/Setup---config.-Maven)
 * [Build & Run demo service](https://github.com/up1/soa_group4/wiki/Run%20demo%20service%20with%20Spring%20boot)
 
 #### Assignment 17/1/2017
