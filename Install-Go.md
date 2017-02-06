@@ -1,4 +1,6 @@
-# ขั้นตอนการดาวน์โหลดและติดตั้งภาษา Go
+# ขั้นตอนการดาวน์โหลดและติดตั้งภาษา Go  
+
+Screen short by _Patopatohoho_
 
 1. ไปที่เว็บ [https://golang.org/](https://golang.org/)
   
