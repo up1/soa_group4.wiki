@@ -12,4 +12,4 @@
 
 `การ Set เช่นนี้เป็นการ Set ชั่วคราวเท่านั้น เมื่อทำการปิดหน้าต่าง command line ต้องทำการ Set ใหม่ทุกรอบ`
 
-[<<Back](https://github.com/up1/soa_group4/wiki)
+[<<<Back](https://github.com/up1/soa_group4/wiki)
