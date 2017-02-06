@@ -13,4 +13,4 @@
 
 #### Assignment 31/1/2017
 * [How to install Go](#)
-* [How to install Silk](#)
+* [How to install & run Silk](#)
