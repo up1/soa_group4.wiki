@@ -25,7 +25,8 @@ _ต้องการ Go Lang และ Git ในการใช้งาน �
 * ถ้ารันแล้ว เทสเคสถูกหมดจะขึ้น PASS แต่ถ้าไม่ผ่านอย่างนอก 1 เคส จะขึ้นว่า NOT PASS
 
   ![](https://www.img.in.th/images/e7c26a7bb88ae0ebed24b5458bfe3217.png)
-   
+
+[<<<Back](https://github.com/up1/soa_group4/wiki)
 
 
 
