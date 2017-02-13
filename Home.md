@@ -18,3 +18,4 @@
 #### Assignment 7/2/2017
 * [Assignment All Files](https://drive.google.com/drive/folders/0B3fXgN0R5CzzaFFGQkg5ZVNvTzQ?usp=sharing)
 * [Product Backlog Items](https://github.com/up1/soa_group4/projects/1)
+* [Presentation PDF File](https://drive.google.com/drive/folders/0B3fXgN0R5CzzaFFGQkg5ZVNvTzQ)
