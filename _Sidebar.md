@@ -2,6 +2,7 @@
 * [Subject summary](Subject summary)
 * Project
    * [Project Overview](Project Overview)
+   * [Project Backlog Item](https://github.com/up1/soa_group4/projects/1)
 * Java
    * [Setup Java](set javac path)
 * Maven
