@@ -7,6 +7,7 @@
    * [State Transition](https://drive.google.com/file/d/0BzBMNFV-GshxbVVFMWxhalFYT2M/view?usp=sharing)
    * [Resources](https://docs.google.com/document/d/1OLSOnbyZZ4QcEsiq02RwS3O-SKV-f7K_-jmiJi5N6ak/edit)
    * [Media Types](https://docs.google.com/document/d/1GeR0YmGYAf3sO-cbCoZnRtl7Pod7WT5qYRvWfiCnAUA/edit)
+   * [Blue Print](https://drive.google.com/file/d/0BxapvOuqGsBBX2RZMUNmVERJdEU/view?usp=sharing)
    * [Presentation PDF File](https://drive.google.com/file/d/0B1hZNLUo0xglMkJmLUVDU013VWs/view?usp=sharing)
 * Java
    * [Setup Java](set javac path)
