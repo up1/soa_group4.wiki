@@ -16,5 +16,5 @@
 * [How to install & run Silk](https://github.com/up1/soa_group4/wiki/Silk---Install-And-Run)
 
 #### Assignment 7/2/2017
-* [Requirements Document](https://docs.google.com/document/d/1Q7CLsctgQbIgrcf1dAiwXmYfIwD1RkcoTG4J3Bw6KqY/edit)
+* [Assignment All Files](https://drive.google.com/drive/folders/0B3fXgN0R5CzzaFFGQkg5ZVNvTzQ?usp=sharing)
 * [Product Backlog Items](https://github.com/up1/soa_group4/projects/1)
