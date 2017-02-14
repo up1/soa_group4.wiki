@@ -27,4 +27,5 @@
 - Log in กับ Log in with facebook แยก Service กัน
 - service ที่ดีควรแยกออกจากระบบหลักได้
 - การทำ Blue print ให้เริ่มจากโฟลวการทำงาน Login -> feed -> explore -> notification แล้วค่อยย่อยแต่ละโฟลวลงไป
+
 [<<<Back](https://github.com/up1/soa_group4/wiki)
