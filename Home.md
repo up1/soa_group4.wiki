@@ -21,5 +21,5 @@
 * [Presentation PDF File](https://drive.google.com/file/d/0B1hZNLUo0xglMkJmLUVDU013VWs/view?usp=sharing)
 
 #### Assignment 14/3/2017
-* [All Blueprint Service Flows](https://drive.google.com/file/d/0B2hJNwnPmIvhSFlhSS15OTNyems/view?usp=sharing)
+* [All Work Flow Diagrams](https://drive.google.com/file/d/0B2hJNwnPmIvhSFlhSS15OTNyems/view?usp=sharing)
 * [Presentation](https://drive.google.com/file/d/0B2hJNwnPmIvhWWM4ZGlRZkMwMjg/view?usp=sharing)
