@@ -6,7 +6,7 @@
 * [Build & Run demo service](https://github.com/up1/soa_group4/wiki/Run%20demo%20service%20with%20Spring%20boot)
 
 #### Assignment 17/1/2017
-* [Project Page](Project Overview)
+* [Project Page](Project-Overview)
 
 #### Assignment 24/1/2017
 * [Database Management through cmd](https://github.com/up1/soa_group4/wiki/Database-Management-through-cmd)
