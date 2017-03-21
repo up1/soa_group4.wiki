@@ -1,7 +1,7 @@
 * [Home](Home)
 * [Subject summary](Subject summary)
 * Project
-   * [Project Overview](Project Overview)
+   * [Project Overview](Project-Overview)
    * [Project Backlog Items](https://github.com/up1/soa_group4/projects/1)
    * [Requirements Document](https://docs.google.com/document/d/1Q7CLsctgQbIgrcf1dAiwXmYfIwD1RkcoTG4J3Bw6KqY/edit)
    * [State Transition](https://drive.google.com/file/d/0BzBMNFV-GshxbVVFMWxhalFYT2M/view?usp=sharing)
