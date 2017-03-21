@@ -10,7 +10,7 @@
    * [Blue Print](https://drive.google.com/file/d/0BxapvOuqGsBBX2RZMUNmVERJdEU/view?usp=sharing)
    * [Presentation PDF File](https://drive.google.com/file/d/0B1hZNLUo0xglMkJmLUVDU013VWs/view?usp=sharing)
 * Java
-   * [Setup Java](set javac path)
+   * [Setup Java](set-javac-path)
 * Maven
    * [Setup Maven](Setup---config.-Maven)
    * [Build & Run Demo Service](Run demo service with Spring boot)
