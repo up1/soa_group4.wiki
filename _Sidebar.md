@@ -9,6 +9,7 @@
    * [Media Types](https://docs.google.com/document/d/1GeR0YmGYAf3sO-cbCoZnRtl7Pod7WT5qYRvWfiCnAUA/edit)
    * [Blue Print](https://drive.google.com/file/d/0BxapvOuqGsBBX2RZMUNmVERJdEU/view?usp=sharing)
    * [Presentation PDF File](https://drive.google.com/file/d/0B1hZNLUo0xglMkJmLUVDU013VWs/view?usp=sharing)
+   * [Work Flow Sequences](https://github.com/up1/soa_group4/wiki/Work-Flow-Sequences)
 * Java
    * [Setup Java](set-javac-path)
 * Maven
