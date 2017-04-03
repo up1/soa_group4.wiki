@@ -26,3 +26,4 @@
 * [Work Flow Sequences (สำหรับตรวจงาน)](https://github.com/up1/soa_group4/wiki/Work-Flow-Sequences)
 
 #### Assignment 1/4/2017
+* [Team's duty](https://github.com/up1/soa_group4/wiki/Team's-duty)
