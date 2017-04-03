@@ -24,3 +24,5 @@
 * [All Work Flow Diagrams](https://drive.google.com/file/d/0B2hJNwnPmIvhSFlhSS15OTNyems/view?usp=sharing)
 * [Presentation](https://drive.google.com/file/d/0B2hJNwnPmIvhWWM4ZGlRZkMwMjg/view?usp=sharing)
 * [Work Flow Sequences (สำหรับตรวจงาน)](https://github.com/up1/soa_group4/wiki/Work-Flow-Sequences)
+
+#### Assignment 1/4/2017
