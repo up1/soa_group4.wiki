@@ -28,4 +28,4 @@
 #### Assignment 1/4/2017
 * [Team's duty](https://github.com/up1/soa_group4/wiki/Team's-duty)
 * [UI Design](https://github.com/up1/soa_group4/wiki/UI-Design)
-* [Presentation]
+* [Presentation](https://dochub.com/users/auth/google_oauth2_check?state=%7B%22ids%22:%5B%220B3PnoKJhP6PLOExubVNpSWwwNzg%22%5D,%22action%22:%22open%22,%22userId%22:%22103489272611920479733%22%7D)
