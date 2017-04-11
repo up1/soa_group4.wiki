@@ -73,3 +73,34 @@
       counter.status.200.health: 1
    }
    ```
+
+5. สามารถเข้าดูข้อมูลการเรียก หรือการส่ง Request มาหา service ดังกล่าวได้จาก url : localhost:9001/trace
+
+   ```
+   {
+      {
+         timestamp: 1491883521188,
+         info: {
+            method: "GET",
+            path: "/favicon.ico",
+            headers: {
+               request: {
+                  host: "localhost:9002",
+                  connection: "keep-alive",
+                  user-agent: "Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36",
+                  accept: "image/webp,image/*,*/*;q=0.8",
+                  referer: "http://localhost:9002/info",
+                  accept-encoding: "gzip, deflate, sdch, br",
+                  accept-language: "th-TH,th;q=0.8",
+                  if-modified-since: "Tue, 11 Apr 2017 03:48:30 GMT"
+               },
+               response: {
+                  X-Application-Context: "application:9002",
+                  Last-Modified: "Tue, 11 Apr 2017 03:48:30 GMT",
+                  status: "304"
+               }
+            }
+         }
+      }
+   }
+   ```
