@@ -104,3 +104,16 @@
       }
    }
    ```
+
+6. และนอกจากนี้ยังสามารถดูข้อมูลแอพได้จาก url : localhost:9001/info
+
+   ```
+   {
+      app: {
+         version: "1.0.0",
+         description: "This is my first spring boot application",
+         name: "Spring Sample Application",
+         author: "DSJIN"
+      }
+   }
+   ```
