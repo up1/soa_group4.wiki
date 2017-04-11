@@ -13,4 +13,21 @@
    </dependency>
    ```
 
-3. เข้าดูข้อมูลได้จาก url : localhost:9001/health
+3. เข้าดูข้อมูลได้จาก url : localhost:9001/health ซึ่งจะมีบอกข้อมูลตามนี้
+
+   ```
+   {
+      status: "UP",
+      diskSpace: {
+         status: "UP",
+         total: 524180639744,
+         free: 145516666880,
+         threshold: 10485760
+      },
+      db: {
+         status: "UP",
+         database: "MySQL",
+         hello: 1
+      }
+   }
+   ```
