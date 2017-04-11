@@ -5,9 +5,12 @@
 1. Download User-service ขึ้นมา (ตัวอย่าง service ที่ต้องการเช็ค)
 
 2. ทำการเพิ่มโค้ดนี้เข้าไปในไฟล์ pom.xml
+
+'''
 <dependency>
 <groupId>org.springframework.boot</groupId>
 <artifactId>spring-boot-starter-actuator</artifactId>
 </dependency>
+'''
 
 3. เข้าดูข้อมูลได้จาก url : localhost:9001/health
