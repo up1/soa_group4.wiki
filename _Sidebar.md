@@ -24,3 +24,5 @@
    * [Install and Run](Silk---Install-And-Run)
 * Docker
    * [Create droplets](https://github.com/up1/soa_group4/wiki/Docker#create-droplets)
+* Health Service
+   * [Health Service Check](https://github.com/up1/soa_group4/wiki/Health-Service)
