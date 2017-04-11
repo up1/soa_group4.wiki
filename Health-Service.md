@@ -13,7 +13,15 @@
    </dependency>
    ```
 
-3. เข้าดูข้อมูลได้จาก url : localhost:9001/health ซึ่งจะมีบอกข้อมูลตามนี้
+3. เพิ่มโค้ดนี้เข้าไปในไฟล์ application.properties
+
+   ```
+   info.app.name=Spring Sample Application
+   info.app.description=This is my first spring boot application
+   info.app.version=1.0.0
+   ```
+
+4. เข้าดูข้อมูลได้จาก url : localhost:9001/health ซึ่งจะมีบอกข้อมูลตามนี้
 
    ```
    {
@@ -32,7 +40,7 @@
    }
    ```
 
-4. และสามารถเข้าดูสถิติตัววัดการประสิทธิภาพการทำงาน และการใช้ทรัพยากรของระบบจาก url : localhost:9001/metrics
+5. และสามารถเข้าดูสถิติตัววัดการประสิทธิภาพการทำงาน และการใช้ทรัพยากรของระบบจาก url : localhost:9001/metrics
 
    ```
    {
@@ -74,7 +82,7 @@
    }
    ```
 
-5. สามารถเข้าดูข้อมูลการเรียก หรือการส่ง Request มาหา service ดังกล่าวได้จาก url : localhost:9001/trace
+6. สามารถเข้าดูข้อมูลการเรียก หรือการส่ง Request มาหา service ดังกล่าวได้จาก url : localhost:9001/trace
 
    ```
    {
@@ -105,7 +113,7 @@
    }
    ```
 
-6. และนอกจากนี้ยังสามารถดูข้อมูลแอพได้จาก url : localhost:9001/info
+7. และนอกจากนี้ยังสามารถดูข้อมูลแอพได้จาก url : localhost:9001/info
 
    ```
    {
