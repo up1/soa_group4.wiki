@@ -23,6 +23,7 @@
    * [Install Go](Install-Go)
    * [Install and Run](Silk---Install-And-Run)
 * Docker
-   * [Create droplets](https://github.com/up1/soa_group4/wiki/Docker#create-droplets)
+   * [Create droplets](Create-droplets)
+   * [Install and run necessary thing](Install-and-run-necessary-thing)
 * Health Service
    * [Health Service Check](https://github.com/up1/soa_group4/wiki/Health-Service)
