@@ -25,5 +25,6 @@
 * Docker
    * [Create droplets](Create-droplets)
    * [Install and run necessary thing](Install-and-run-necessary-thing)
+   * [Prepare project](Prepare-project)
 * Health Service
    * [Health Service Check](https://github.com/up1/soa_group4/wiki/Health-Service)
