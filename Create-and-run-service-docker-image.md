@@ -3,7 +3,7 @@
   `git clone https://github.com/up1/soa_group4.git`  
   
 * ถ้ายังไม่ได้เอาขึ้น master ก็ clone แบบนี้  
-  เปลี่ยน **develop** ให้เป็น branch ของตัวเอง เช่น **feature/MatchingService**
+  เปลี่ยน **develop** ให้เป็น branch ของตัวเอง เช่น **feature/MatchingService**  
   `git clone -b develop --single-branch https://github.com/up1/soa_group4.git`  
   
 ## Build ans run docker-image
