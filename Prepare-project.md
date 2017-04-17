@@ -1,5 +1,5 @@
 ## pom.xml
-* เพิ่ม plugin เพื่อให้สร้างไฟล์ image ได้
+* เพิ่ม plugin เพื่อให้สร้างไฟล์ image ได้ (imageในที่นี้ไม่ใช่รูปแต่เป็นfileที่รันเป็นcontainerในdocker)
 * ท้ายๆของไฟล์ จะอยู่ข้างใน `<plugins></plugins>` อีกทีนึง ดูดีๆ
 * `<imageName></imageName>` ตรงนี้จะเป็นชื่อ image ที่ได้
 ```
