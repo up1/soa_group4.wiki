@@ -1,6 +1,7 @@
 ## pom.xml
 * เพิ่ม plugin เพื่อให้สร้างไฟล์ image ได้
 * ท้ายๆของไฟล์ จะอยู่ข้างใน `<plugins></plugins>` อีกทีนึง ดูดีๆ
+* `<imageName></imageName>` ตรงนี้จะเป็นชื่อ image ที่ได้
 ```
 <plugin>
 	<groupId>com.spotify</groupId>
