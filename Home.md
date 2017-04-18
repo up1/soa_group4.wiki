@@ -1,4 +1,4 @@
-:space_invader:# Welcome to the soa_group4 wiki!:space_invader:
+# :space_invader:Welcome to the soa_group4 wiki!:space_invader:
 
 #### Workshop 17/1/2017
 * [Set Java Path](https://github.com/up1/soa_group4/wiki/set%20javac%20path)
