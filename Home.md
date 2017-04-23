@@ -1,4 +1,5 @@
-# :space_invader:Welcome to the soa_group4 wiki!:space_invader: 1
+# :space_invader:Welcome to the soa_group4 wiki!:space_invader: #
+
 สมาชิกกลุ่ม 4 ที่จะไม่มีการอัพโค้ดจนกว่าจะเกิดภัยพิบัติที่เรียกว่า "ส่งงาน"
 บอกลาเพื่อนๆ ล่วงหน้า เราจะหายไปพร้อมๆ กัน บรัยส์
 -------------------------------------------------------------------
