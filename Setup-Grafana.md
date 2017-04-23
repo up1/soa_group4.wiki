@@ -9,7 +9,7 @@
 6. เมื่อเข้ามาให้ทำการคลิกที่ Logo มุมบนซ้ายมี และเข้าไปที่เมนู Data source
 7. เมื่อเข้าไปแล้วให้ทำการตั้งค่า Type เป็น Prometheus และทำการตั้งค่า http เป็นที่อยู่ port 9090 ให้เรียบร้อย จากนั้นกด Add
 
-### การสร้าง Dashboard & Graph
+### :chart_with_upwards_trend: การสร้าง Dashboard & Graph
 1. คลิก Logo ที่มุมบนซ้าย
 2. เลือกเมนู Dashboard
 3. กดสร้าง Dashboard ใหม่
