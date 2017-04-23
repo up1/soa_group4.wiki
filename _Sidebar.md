@@ -31,4 +31,4 @@
    * [Health Service Check](https://github.com/up1/soa_group4/wiki/Health-Service)
 * Prometheus & Grafana
    * [Setup Prometheus](https://github.com/up1/soa_group4/wiki/Set-up-Prometheus)
-   * [Setup Grafana](#)
+   * [Setup Grafana](https://github.com/up1/soa_group4/wiki/Setup-Grafana)
