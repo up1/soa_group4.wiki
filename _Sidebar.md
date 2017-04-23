@@ -23,7 +23,7 @@
    * [Install Go](Install-Go)
    * [Install and Run](Silk---Install-And-Run)
 * Docker
-   * [Create droplets](Create-droplets)
+   * [Create droplets](Docker)
    * [Install and run necessary thing](Install-and-run-necessary-thing)
    * [Prepare project](Prepare-project)
    * [Create and run service docker image](Create-and-run-service-docker-image)
