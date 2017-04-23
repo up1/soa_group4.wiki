@@ -1,6 +1,6 @@
 # :space_invader:How to setup Grafana:space_invader:
 
-### :dvd:การติดตั้งและเชื่อมต่อกับ Prometheus
+### :dvd: การติดตั้งและเชื่อมต่อกับ Prometheus
 1. ทำการดาวน์โหลดไฟล์ Grafana จาก https://grafana.com/ มา
 2. ทำการแตกไฟล์ไว้ในโฟลเดอร์ที่ต้องการ
 3. จากนั้นเข้าไปในโฟลเดอร์ bin ให้ทำการรันไฟล์ grafana-server.exe
