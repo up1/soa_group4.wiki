@@ -1,8 +1,7 @@
 # :space_invader:How to set up Prometheus:space_invader:
 
 1. Download file Prometheus ที่ [https://prometheus.io/download](https://prometheus.io/download)
-2. ทำการแตกไฟล์ในโฟลเดอร์ที่ต้องการ โดยไม่ต้องทำการรันไฟล์หรือติดตั้งอะไรทั้งสิ้น
-3. ทำการเพิ่มโค้ดด้านล่างนี้ในไฟล์ pom.xml
+2. ทำการเพิ่มโค้ดด้านล่างนี้ในไฟล์ pom.xml
    ```
    <dependency>
       <groupId>com.moelholm</groupId>
@@ -10,4 +9,14 @@
       <version>1.0.1</version>
    </dependency>
    ```
-4. 
+3. ทำการแตกไฟล์ในโฟลเดอร์ที่ต้องการ โดยไม่ต้องทำการรันไฟล์หรือติดตั้งอะไรทั้งสิ้น
+4. เข้าไปในโฟลเดอร์ที่เราทำการแตกไฟล์ไว้จะเจอไฟล์ที่ชื่อว่า prometheus.yml ให้ทำการเปิดด้วย sublime text
+5. ตรงหัวข้อ scrape_configs: ให้เราทำการแก้โค้ดเป็นตามด้านล่างนี้
+   ```
+   scrape_configs:
+      - job_name: 'user-service' //เราสามารถเปลี่ยนชื่อส่วนนี้ตาม service ของเราได้
+         scrape_interval: 5s
+         metrics_path: '/prometheus'
+         static_configs:
+            - targets: ['localhost:9001'] //พอร์ทที่ใช้ในการเชื่อมต่อให้แก้ให้เป็นพอร์ทเดียวกับ service เรา
+   ```
