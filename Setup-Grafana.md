@@ -1,1 +1,1 @@
-# How to setup Grafana
+# :space_invader:How to setup Grafana:space_invader:
