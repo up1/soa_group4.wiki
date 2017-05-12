@@ -6,7 +6,7 @@
   เปลี่ยน **develop** ให้เป็น branch ของตัวเอง เช่น **feature/MatchingService**  
   `git clone -b develop --single-branch https://github.com/up1/soa_group4.git`  
   
-## Build ans run docker-image
+## Build and run docker-image
 * เข้าไปที่ directory ของ service ที่จะรัน  
   เช่น `cd soa_group4/MatchingService`  
   
@@ -18,5 +18,5 @@
   
 * Runnnnnnnnnn
   แก้ port ให้ตรงกับที่ service ใช้  
-  กับชื่อ service
+  กับชื่อ service  
   `docker run -p 9001:9001 -it MatchinhService`
