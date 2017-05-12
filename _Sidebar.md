@@ -1,5 +1,10 @@
 * [Home](Home)
 * [Subject summary](Subject-summary)
+* Docker
+   * [Create droplets](Docker)
+   * [Install and run necessary thing](Install-and-run-necessary-thing)
+   * [Prepare project](Prepare-project)
+   * [Create and run service docker image](Create-and-run-service-docker-image)
 * Project
    * [Project Overview](Project-Overview)
    * [Project Backlog Items](https://github.com/up1/soa_group4/projects/1)
@@ -22,11 +27,6 @@
 * API testing with Silk
    * [Install Go](Install-Go)
    * [Install and Run](Silk---Install-And-Run)
-* Docker
-   * [Create droplets](Docker)
-   * [Install and run necessary thing](Install-and-run-necessary-thing)
-   * [Prepare project](Prepare-project)
-   * [Create and run service docker image](Create-and-run-service-docker-image)
 * Health Service
    * [Health Service Check](https://github.com/up1/soa_group4/wiki/Health-Service)
 * Prometheus & Grafana
